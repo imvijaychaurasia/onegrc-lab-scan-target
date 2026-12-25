@@ -1,0 +1,3 @@
+# old on purpose: published weaknesses, for scanners to find
+PyYAML==5.3
+Jinja2==2.11.1
